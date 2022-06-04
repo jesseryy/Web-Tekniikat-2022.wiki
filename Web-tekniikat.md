@@ -1,2 +1,3 @@
 Welcome to the Web-Tekniikat-2022 wiki!<br>
-Sivusto jolla on historiaa alaskanmalamuuteista ja kuvia omasta malamuutistani.
+Tässä repostoriossa web-tekniikat kurssin koodit.<br>
+koodasin sivuston, jossa on historiaa malamuuteista ja kuvia omasta malamuutistani.
