@@ -1,1 +1,1 @@
-Koodit sivustoon jossa tietoa alaskanmalamuuteista yleisesti ja kuvia omasta malamuutistani
+Jesse Ryynälä TIK22
